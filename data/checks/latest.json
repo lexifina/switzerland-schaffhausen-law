@@ -1,5 +1,5 @@
 {
- "generated": "2026-11-30T07:05:46Z",
+ "generated": "2026-12-01T07:03:30Z",
  "latest": {
   "lexwork-schaffhausen|switzerland/schaffhausen/acts": {
    "attempt": 1,
@@ -13,7 +13,7 @@
     "unreadable": 0
    },
    "census": {
-    "checked": 66,
+    "checked": 65,
     "current": 424,
     "gone": 0,
     "held": 424,
@@ -23,26 +23,26 @@
     "repo": 424,
     "source_in_scope": 424
    },
-   "check_id": "ch-lexwork-schaffhausen-20261130T063420Z",
+   "check_id": "ch-lexwork-schaffhausen-20261201T063830Z",
    "commits": null,
    "corpus": "switzerland/schaffhausen/acts",
    "error": null,
-   "finished": "2026-11-30T06:36:37Z",
+   "finished": "2026-12-01T06:41:00Z",
    "flags": [
     {
-     "detail": "6 of 90 texts differ from the source",
+     "detail": "6 of 96 texts differ from the source",
      "flag": "verify-differ"
     }
    ],
-   "gap": 4,
-   "note": "rechtsbuch.sh.ch: index of 432 acts (432 in force); held 424; 0 in force and in scope not held yet, 8 out of scope (land-use plans, concessions, directives, forms: as the builder), 0 published only as PDF; 66 held acts compared with the collection this check (every one within 7 days); 0 candidate acts read",
+   "gap": 2,
+   "note": "rechtsbuch.sh.ch: index of 432 acts (432 in force); held 424; 0 in force and in scope not held yet, 8 out of scope (land-use plans, concessions, directives, forms: as the builder), 0 published only as PDF; 65 held acts compared with the collection this check (every one within 7 days); 0 candidate acts read",
    "outcome": "no-change",
    "published": {
     "added": [],
     "changed": [],
     "removed": []
    },
-   "requests": 130,
+   "requests": 140,
    "runner": "lawwatch switzerland (08a05acd17)",
    "schema": "lexifina-check/1",
    "seen": {
@@ -52,7 +52,7 @@
    },
    "snapshot": "432 entries, 432 in force (rechtsbuch.sh.ch)",
    "source": "lexwork-schaffhausen",
-   "started": "2026-11-30T06:34:20Z",
+   "started": "2026-12-01T06:38:30Z",
    "unexplained": 0,
    "update": {
     "left_for_next_check": 0,
@@ -67,20 +67,20 @@
    "verify": {
     "cycle_days": 7,
     "examples": [
+     "171.110 (171-110): 2025-01-01",
+     "180.110 (180-110): 2025-01-01",
      "910.100 (910-100-kantonales-landwirtschaftsgesetz-lwg): 2026-04-01",
      "832.111 (832-111): 2024-01-01",
      "641.100 (641-100): 2025-01-01",
-     "700.101 (700-101-bauv): 2026-01-01",
-     "171.110 (171-110): 2025-01-01",
-     "180.110 (180-110): 2025-01-01"
+     "700.101 (700-101-bauv): 2026-01-01"
     ],
     "held": 424,
-    "method": "each act compared this check (66 of 424: a seventh of the held acts, every one within 7 days, and the acts this check wrote) read again from rechtsbuch.sh.ch (the act document and each version by id); every version held here against the collection's XHTML of the same day, letters and digits (the builder's letters check, ch_cantons.letters_check, so how a parse splits the text into files does not count); and the corpus's newest version rendered by the builder (gitlaw_common) against the files at the tip of main. A difference is corrected by the next check's update when today's parse gives back the act's other held versions exactly; otherwise it is listed for a rebuild decision",
+    "method": "each act compared this check (65 of 424: a seventh of the held acts, every one within 7 days, and the acts this check wrote) read again from rechtsbuch.sh.ch (the act document and each version by id); every version held here against the collection's XHTML of the same day, letters and digits (the builder's letters check, ch_cantons.letters_check, so how a parse splits the text into files does not count); and the corpus's newest version rendered by the builder (gitlaw_common) against the files at the tip of main. A difference is corrected by the next check's update when today's parse gives back the act's other held versions exactly; otherwise it is listed for a rebuild decision",
     "not_compared": {},
     "not_compared_why": null,
     "ok": false,
-    "swept": 66,
-    "versions_checked": 90,
+    "swept": 65,
+    "versions_checked": 96,
     "versions_differ": 6
    }
   }
