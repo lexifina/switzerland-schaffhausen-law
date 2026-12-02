@@ -463,6 +463,12 @@
     "970-110"
    ],
    "sha256": "3d5c3256fbf11cdd4d489ef4677e59397f54507beac55491d9be887508039f60"
+  },
+  "95-watch-20261202-001.json": {
+   "acts": [
+    "211-222-alimentenbevorschussungsverordnung"
+   ],
+   "sha256": "a63e47f18cadc27ad2c2f09b8100f544ab43d064a36da8e91575b8fda9bf9da9"
   }
  },
  "schema": 1
