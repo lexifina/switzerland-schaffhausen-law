@@ -6,18 +6,19 @@
 
 Wie global-law jedes Land beobachtet: [global-law monitoring/](https://github.com/lexifina/global-law/tree/main/monitoring). Diese Seite zeigt dasselbe nur für Schaffhausen: jedes Lesen einer amtlichen Quelle, wann, und was daraus folgte (Vorschriften hinzugefügt, geändert und entfernt). Maschinenlesbar in [data/checks/](../data/checks/) (JSON Lines, Schema `lexifina-check/1`), in `git log` als Commits mit `Kind: check` und Monat für Monat in [checks/](checks/).
 
-**Letzte Prüfung:** 2026-12-01 06:41 UTC, Schaffhausen: Systematische Sammlung (rechtsbuch.sh.ch): 140 Adressen gelesen; 0 hinzugefügt, 0 geändert, 0 entfernt; keine Änderung; 2 nicht veröffentlicht, davon 0 ohne Grund. Hinweise: `verify-differ`.
+**Letzte Prüfung:** 2026-12-02 06:15 UTC, Schaffhausen: Systematische Sammlung (rechtsbuch.sh.ch): 121 Adressen gelesen; 0 hinzugefügt, 1 geändert, 0 entfernt; Änderungen gefunden; 3 nicht veröffentlicht, davon 0 ohne Grund. Hinweise: `verify-differ`.
 
 ## Quellen
 
 | Quelle | Ordner | Wie oft | Letzte erfolgreiche Prüfung | Letztes Ergebnis | Stand |
 | --- | --- | --- | --- | --- | --- |
-| [Schaffhausen: Systematische Sammlung (rechtsbuch.sh.ch)](https://rechtsbuch.sh.ch/) | `<act>/` | täglich | 2026-12-01 06:41 UTC | keine Änderung | beobachtet |
+| [Schaffhausen: Systematische Sammlung (rechtsbuch.sh.ch)](https://rechtsbuch.sh.ch/) | `<act>/` | täglich | 2026-12-02 06:15 UTC | Änderungen gefunden | beobachtet |
 
 ## Die letzten 30 Tage
 
 | Beginn (UTC) | Quelle | Gelesen | Hinzugefügt | Geändert | Entfernt | Nicht veröffentlicht (ohne Grund) | Ergebnis | Commits |
 | --- | --- | ---: | ---: | ---: | ---: | ---: | --- | ---: |
+| [2026-12-02 06:12](checks/2026-12.md#ch-lexwork-schaffhausen-20261202t061259z) | lexwork-schaffhausen | 121 | 0 | 1 | 0 | 3 (0) | Änderungen gefunden `verify-differ` | [3](https://github.com/lexifina/switzerland-schaffhausen-law/compare/176dfc25da14...18699038d205) |
 | [2026-12-01 06:38](checks/2026-12.md#ch-lexwork-schaffhausen-20261201t063830z) | lexwork-schaffhausen | 140 | 0 | 0 | 0 | 2 (0) | keine Änderung `verify-differ` | — |
 | [2026-11-30 06:34](checks/2026-11.md#ch-lexwork-schaffhausen-20261130t063420z) | lexwork-schaffhausen | 130 | 0 | 0 | 0 | 4 (0) | keine Änderung `verify-differ` | — |
 | [2026-11-29 06:23](checks/2026-11.md#ch-lexwork-schaffhausen-20261129t062301z) | lexwork-schaffhausen | 139 | 0 | 0 | 0 | 6 (0) | keine Änderung `verify-differ` | — |

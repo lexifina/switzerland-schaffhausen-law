@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-01T07:03:30Z",
+ "generated": "2026-12-02T06:36:48Z",
  "latest": {
   "lexwork-schaffhausen|switzerland/schaffhausen/acts": {
    "attempt": 1,
@@ -13,55 +13,75 @@
     "unreadable": 0
    },
    "census": {
-    "checked": 65,
-    "current": 424,
+    "checked": 67,
+    "current": 423,
     "gone": 0,
     "held": 424,
     "not_at_source": 0,
     "out_of_scope": 8,
-    "pending": 0,
+    "pending": 1,
     "repo": 424,
     "source_in_scope": 424
    },
-   "check_id": "ch-lexwork-schaffhausen-20261201T063830Z",
-   "commits": null,
+   "check_id": "ch-lexwork-schaffhausen-20261202T061259Z",
+   "commits": {
+    "count": 3,
+    "from": "176dfc25da14c5855e19d69c539a501a499e3bc9",
+    "to": "18699038d205a244eea655e6a94b8156245ebc74"
+   },
    "corpus": "switzerland/schaffhausen/acts",
    "error": null,
-   "finished": "2026-12-01T06:41:00Z",
+   "finished": "2026-12-02T06:15:27Z",
    "flags": [
     {
-     "detail": "6 of 96 texts differ from the source",
+     "detail": "6 of 93 texts differ from the source",
      "flag": "verify-differ"
     }
    ],
-   "gap": 2,
-   "note": "rechtsbuch.sh.ch: index of 432 acts (432 in force); held 424; 0 in force and in scope not held yet, 8 out of scope (land-use plans, concessions, directives, forms: as the builder), 0 published only as PDF; 65 held acts compared with the collection this check (every one within 7 days); 0 candidate acts read",
-   "outcome": "no-change",
+   "gap": 3,
+   "note": "rechtsbuch.sh.ch: index of 432 acts (432 in force); held 424; 0 in force and in scope not held yet, 8 out of scope (land-use plans, concessions, directives, forms: as the builder), 0 published only as PDF; 67 held acts compared with the collection this check (every one within 7 days); 0 candidate acts read",
+   "outcome": "changed",
    "published": {
     "added": [],
-    "changed": [],
+    "changed": [
+     "211.222",
+     "730.101"
+    ],
     "removed": []
    },
-   "requests": 140,
+   "requests": 121,
    "runner": "lawwatch switzerland (08a05acd17)",
    "schema": "lexifina-check/1",
    "seen": {
     "added": [],
-    "changed": [],
+    "changed": [
+     "211.222"
+    ],
     "removed": []
    },
    "snapshot": "432 entries, 432 in force (rechtsbuch.sh.ch)",
    "source": "lexwork-schaffhausen",
-   "started": "2026-12-01T06:38:30Z",
+   "started": "2026-12-02T06:12:59Z",
    "unexplained": 0,
    "update": {
+    "append": {
+     "commits": 2,
+     "corrections": null,
+     "extended_acts": [
+      "211-222-alimentenbevorschussungsverordnung",
+      "730-101-energieverordnung-enerv"
+     ],
+     "new_acts": []
+    },
     "left_for_next_check": 0,
     "letters_check_dropped": {},
     "new": 0,
     "nothing_new": 5,
-    "parts": [],
+    "parts": [
+     "95-watch-20261202-001.json"
+    ],
     "pdf_only": 0,
-    "re_read": 0,
+    "re_read": 1,
     "unreadable": 0
    },
    "verify": {
@@ -75,12 +95,12 @@
      "700.101 (700-101-bauv): 2026-01-01"
     ],
     "held": 424,
-    "method": "each act compared this check (65 of 424: a seventh of the held acts, every one within 7 days, and the acts this check wrote) read again from rechtsbuch.sh.ch (the act document and each version by id); every version held here against the collection's XHTML of the same day, letters and digits (the builder's letters check, ch_cantons.letters_check, so how a parse splits the text into files does not count); and the corpus's newest version rendered by the builder (gitlaw_common) against the files at the tip of main. A difference is corrected by the next check's update when today's parse gives back the act's other held versions exactly; otherwise it is listed for a rebuild decision",
+    "method": "each act compared this check (67 of 424: a seventh of the held acts, every one within 7 days, and the acts this check wrote) read again from rechtsbuch.sh.ch (the act document and each version by id); every version held here against the collection's XHTML of the same day, letters and digits (the builder's letters check, ch_cantons.letters_check, so how a parse splits the text into files does not count); and the corpus's newest version rendered by the builder (gitlaw_common) against the files at the tip of main. A difference is corrected by the next check's update when today's parse gives back the act's other held versions exactly; otherwise it is listed for a rebuild decision",
     "not_compared": {},
     "not_compared_why": null,
     "ok": false,
-    "swept": 65,
-    "versions_checked": 96,
+    "swept": 67,
+    "versions_checked": 93,
     "versions_differ": 6
    }
   }
