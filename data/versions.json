@@ -2605,12 +2605,21 @@
    "versions": [
     {
      "from": "2017-01-01",
+     "to": "2026-11-30",
+     "status": "replaced",
+     "text_as_of": null,
+     "units": 24,
+     "source_url": "https://rechtsbuch.sh.ch/api/de/texts_of_law/211.222/versions/1745",
+     "sha256": "ab51089334932cc9c5291eec31a978128ca014ff52600c7db0135570186cca24"
+    },
+    {
+     "from": "2026-12-01",
      "to": null,
      "status": "as captured",
      "text_as_of": null,
-     "units": 24,
+     "units": 23,
      "source_url": "https://rechtsbuch.sh.ch/api/de/texts_of_law/211.222",
-     "sha256": "fb2b352e63684ded06161125824be62d63f586acb7f5aef827ce6f524feb5c39"
+     "sha256": "19c8f2492e83abf15aeb4815254e78c136385ba37c10fb4a2dc3eaa3aba6946a"
     }
    ]
   },
@@ -4804,7 +4813,7 @@
     {
      "from": "2026-01-01",
      "to": "2026-11-30",
-     "status": "as captured",
+     "status": "replaced",
      "text_as_of": null,
      "units": 70,
      "source_url": "https://rechtsbuch.sh.ch/api/de/texts_of_law/730.101",
@@ -4813,7 +4822,7 @@
     {
      "from": "2026-12-01",
      "to": null,
-     "status": "not yet in force",
+     "status": "as captured",
      "text_as_of": null,
      "units": 69,
      "source_url": "https://rechtsbuch.sh.ch/api/de/texts_of_law/730.101/versions/2132",

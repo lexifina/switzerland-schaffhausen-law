@@ -1,6 +1,6 @@
 # How this repository was made (Schaffhausen)
 
-This file is written by the build on 2026-11-25, the day the source data was retrieved.
+This file is written by the build on 2026-12-02, the day the source data was retrieved.
 
 ## Sources
 
@@ -136,7 +136,7 @@ Every word of law in this repository comes from these sources. Lexifina reads th
 | `211-111` | Kantonale Zivilstandsverordnung | 1 | 2021-01-01 to 2021-01-01 |
 | `211-121` | Verordnung betreffend die Aufsicht über die Stiftungen | 2 | 2012-01-01 to 2026-01-01 |
 | `211-221` | Kantonale Adoptionsverordnung | 1 | 2018-01-01 to 2018-01-01 |
-| `211-222-alimentenbevorschussungsverordnung` | Verordnung über die Inkassohilfe und Bevorschussung von Unterhaltsbeiträgen für Kinder | 1 | 2017-01-01 to 2017-01-01 |
+| `211-222-alimentenbevorschussungsverordnung` | Verordnung über die Inkassohilfe und Bevorschussung von Unterhaltsbeiträgen für Kinder | 2 | 2017-01-01 to 2026-12-01 |
 | `211-223` | Verordnung über die Zusammenarbeit in der Jugendpolitik und Jugendhilfe | 1 | 2024-03-01 to 2024-03-01 |
 | `211-224` | Kantonale Pflegekinderverordnung | 2 | 2024-08-01 to 2026-01-01 |
 | `211-231` | Erbschaftsverordnung | 1 | 2016-05-01 to 2016-05-01 |
@@ -439,21 +439,21 @@ Every word of law in this repository comes from these sources. Lexifina reads th
 | `960-112` | Beschluss der Verwaltungskommission der Gebäudeversicherung betreffend die Gebäudeversicherungsprämien | 1 | 2006-01-01 to 2006-01-01 |
 | `970-110` | Beschluss über einen «Schaffhauser Preis für Entwicklungszusammenarbeit» | 1 | 2001-07-02 to 2001-07-02 |
 
-The build made 552 commits:
+The build made 554 commits:
 
 | Commits | Kind |
 | ---: | --- |
 | 242 | baseline texts where the record starts |
-| 310 | named laws, court decisions and treaties |
+| 312 | named laws, court decisions and treaties |
 | 0 | changes no amendment note explains, credited to the publisher |
 | 0 | corrections to the existing record |
 | 0 | printing or layout changes |
 
 Other counts:
-- 10 commits on the branch `zukunft`: laws not yet in force on 2026-11-25.
+- 10 commits on the branch `zukunft`: laws not yet in force on 2026-12-02.
 - 18 commits dated 1 January 1970: in force before 1970, with the real day in their `In-force` trailer.
-- 1256 laws in the record.
-- 852 tags.
+- 1257 laws in the record.
+- 854 tags.
 
 ## Dates
 
@@ -465,7 +465,7 @@ When a law gives no date of its own, the default rule applies: Each version is d
 
 `tools/build.py` turns the corpus into this history in one pass: one commit per law, on the day it took effect. The same corpus always gives the same commit hashes. `tools/check_repo.py` reads every version back from git and compares it with the corpus. `tools/on.py` shows the law as it stood on any date. The corpus format is described in `tools/SCHEMA.md`.
 
-- Corpus: sha256 `a5ab1da38d9477919d0ff8633ffe787bb7da2b245a95a630bb2c005cb0df5e65` (7355619 bytes).
+- Corpus: sha256 `ee484641c59b7799a792514d4e466a5386d3872aaea93d4a94deb2c42cfc62ab` (7379298 bytes).
 - Builder blob hashes (`git hash-object`): `build.py` `3ed15ed797641367480d7d9c7e1a7c0b0f34d538`, `check.py` `e340718c28cd5b0edbe37bdeab1aac31427ada66`, `on.py` `467264bb286660494d9b93836dbef5109b4fa759`.
 - Python 3.14.0; git version 2.52.0.windows.1.
 

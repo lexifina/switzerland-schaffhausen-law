@@ -1,6 +1,6 @@
 # Energieverordnung
 
-Energieverordnung, EnerV · 3 versions, from 2024-01-01 (latest in force: 2026-01-01) · <https://rechtsbuch.sh.ch/app/de/texts_of_law/730.101>
+Energieverordnung, EnerV · 3 versions, from 2024-01-01 (latest in force: 2026-12-01) · <https://rechtsbuch.sh.ch/app/de/texts_of_law/730.101>
 
 | Provision | File | Changes | Last changed |
 | --- | --- | ---: | --- |
@@ -72,5 +72,4 @@ Energieverordnung, EnerV · 3 versions, from 2024-01-01 (latest in force: 2026-0
 | § A5-1 | [art-a005-001.md](art-a005-001.md) | 2 | 2026-12-01 |
 | § A6-1 | [art-a006-001.md](art-a006-001.md) | 1 | 2026-12-01 |
 | § A7-1 | [art-a007-001.md](art-a007-001.md) | 0 |  |
-| Gliederung | [gliederung.md](gliederung.md) | 2 | 2026-12-01 |
 | Titel und Ingress | [ingress.md](ingress.md) | 2 | 2026-12-01 |
