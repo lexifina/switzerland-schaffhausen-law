@@ -8,9 +8,9 @@ How global-law measures how current every country is: [global-law FRESHNESS.md](
 
 ### Schaffhausen: systematic collection (rechtsbuch.sh.ch) · `switzerland/schaffhausen/acts`
 
-- The official source last read and every act held here checked against it: **2026-12-02 06:15 UTC**.
-- Acts held here: 424; current at the source: 423; changed at the source since the version held here: 1; no longer at the source: 0.
+- The official source last read and every act held here checked against it: **2026-12-03 06:05 UTC**.
+- Acts held here: 424; current at the source: 424; changed at the source since the version held here: 0; no longer at the source: 0.
 - Compared with the source in this read: 67 of the 424 acts held here; the others were not compared in this read (see the check's note).
-- Not published: 3 (in force later: 3); with no reason: 0.
+- Not published: 5 (in force later: 5); with no reason: 0.
 
 In detail: [monitoring/](monitoring/README.en.md). For programs: [data/checks/latest.json](data/checks/latest.json).
