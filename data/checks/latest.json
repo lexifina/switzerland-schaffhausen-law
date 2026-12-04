@@ -1,12 +1,14 @@
 {
- "generated": "2026-12-03T06:26:44Z",
+ "generated": "2026-12-04T06:30:59Z",
  "latest": {
   "lexwork-schaffhausen|switzerland/schaffhausen/acts": {
    "attempt": 1,
    "audit": {
-    "examples": [],
-    "match_neither": 0,
-    "match_new": 5,
+    "examples": [
+     "414.205: 97% of the held version's words found in the collection's PDF"
+    ],
+    "match_neither": 1,
+    "match_new": 4,
     "match_old": 0,
     "method": "the collection's PDF of the act's current version (its pdf_link, a second rendering of the same text), its words against the words of the version held here (97% or more found = agrees)",
     "sampled": 5,
@@ -23,18 +25,22 @@
     "repo": 424,
     "source_in_scope": 424
    },
-   "check_id": "ch-lexwork-schaffhausen-20261203T060333Z",
+   "check_id": "ch-lexwork-schaffhausen-20261204T060431Z",
    "commits": null,
    "corpus": "switzerland/schaffhausen/acts",
    "error": null,
-   "finished": "2026-12-03T06:05:02Z",
+   "finished": "2026-12-04T06:06:00Z",
    "flags": [
     {
-     "detail": "6 of 94 texts differ from the source",
+     "detail": "6 of 100 texts differ from the source",
      "flag": "verify-differ"
+    },
+    {
+     "detail": "1 of 5 read again by a second route disagree",
+     "flag": "audit-disagrees"
     }
    ],
-   "gap": 5,
+   "gap": 3,
    "note": "rechtsbuch.sh.ch: index of 432 acts (432 in force); held 424; 0 in force and in scope not held yet, 8 out of scope (land-use plans, concessions, directives, forms: as the builder), 0 published only as PDF; 67 held acts compared with the collection this check (every one within 7 days); 0 candidate acts read",
    "outcome": "no-change",
    "published": {
@@ -52,7 +58,7 @@
    },
    "snapshot": "432 entries, 432 in force (rechtsbuch.sh.ch)",
    "source": "lexwork-schaffhausen",
-   "started": "2026-12-03T06:03:33Z",
+   "started": "2026-12-04T06:04:31Z",
    "unexplained": 0,
    "update": {
     "left_for_next_check": 0,
@@ -80,7 +86,7 @@
     "not_compared_why": null,
     "ok": false,
     "swept": 67,
-    "versions_checked": 94,
+    "versions_checked": 100,
     "versions_differ": 6
    }
   }
