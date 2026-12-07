@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-06T06:33:59Z",
+ "generated": "2026-12-07T06:29:38Z",
  "latest": {
   "lexwork-schaffhausen|switzerland/schaffhausen/acts": {
    "attempt": 1,
@@ -23,18 +23,18 @@
     "repo": 424,
     "source_in_scope": 424
    },
-   "check_id": "ch-lexwork-schaffhausen-20261206T061129Z",
+   "check_id": "ch-lexwork-schaffhausen-20261207T060541Z",
    "commits": null,
    "corpus": "switzerland/schaffhausen/acts",
    "error": null,
-   "finished": "2026-12-06T06:13:00Z",
+   "finished": "2026-12-07T06:07:12Z",
    "flags": [
     {
-     "detail": "7 of 102 texts differ from the source",
+     "detail": "7 of 91 texts differ from the source",
      "flag": "verify-differ"
     }
    ],
-   "gap": 7,
+   "gap": 3,
    "note": "rechtsbuch.sh.ch: index of 432 acts (432 in force); held 424; 0 in force and in scope not held yet, 8 out of scope (land-use plans, concessions, directives, forms: as the builder), 0 published only as PDF; 67 held acts compared with the collection this check (every one within 7 days); 0 candidate acts read",
    "outcome": "no-change",
    "published": {
@@ -52,7 +52,7 @@
    },
    "snapshot": "432 entries, 432 in force (rechtsbuch.sh.ch)",
    "source": "lexwork-schaffhausen",
-   "started": "2026-12-06T06:11:29Z",
+   "started": "2026-12-07T06:05:41Z",
    "unexplained": 0,
    "update": {
     "left_for_next_check": 0,
@@ -67,13 +67,13 @@
    "verify": {
     "cycle_days": 7,
     "examples": [
+     "910.100 (910-100-kantonales-landwirtschaftsgesetz-lwg): 2026-04-01",
      "832.111 (832-111): 2024-01-01",
      "641.100 (641-100): 2025-01-01",
      "700.101 (700-101-bauv): 2026-01-01",
      "730.101 (730-101-energieverordnung-enerv): 2026-01-01",
      "171.110 (171-110): 2025-01-01",
-     "180.110 (180-110): 2025-01-01",
-     "910.100 (910-100-kantonales-landwirtschaftsgesetz-lwg): 2026-04-01"
+     "180.110 (180-110): 2025-01-01"
     ],
     "held": 424,
     "method": "each act compared this check (67 of 424: a seventh of the held acts, every one within 7 days, and the acts this check wrote) read again from rechtsbuch.sh.ch (the act document and each version by id); every version held here against the collection's XHTML of the same day, letters and digits (the builder's letters check, ch_cantons.letters_check, so how a parse splits the text into files does not count); and the corpus's newest version rendered by the builder (gitlaw_common) against the files at the tip of main. A difference is corrected by the next check's update when today's parse gives back the act's other held versions exactly; otherwise it is listed for a rebuild decision",
@@ -81,7 +81,7 @@
     "not_compared_why": null,
     "ok": false,
     "swept": 67,
-    "versions_checked": 102,
+    "versions_checked": 91,
     "versions_differ": 7
    }
   }
