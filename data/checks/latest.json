@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-09T16:24:29Z",
+ "generated": "2026-12-10T00:55:37Z",
  "latest": {
   "lexwork-schaffhausen|switzerland/schaffhausen/acts": {
    "attempt": 1,
@@ -23,18 +23,18 @@
     "repo": 424,
     "source_in_scope": 424
    },
-   "check_id": "ch-lexwork-schaffhausen-20261209T160238Z",
+   "check_id": "ch-lexwork-schaffhausen-20261210T003128Z",
    "commits": null,
    "corpus": "switzerland/schaffhausen/acts",
    "error": null,
-   "finished": "2026-12-09T16:04:07Z",
+   "finished": "2026-12-10T00:32:56Z",
    "flags": [
     {
-     "detail": "8 of 95 texts differ from the source",
+     "detail": "8 of 98 texts differ from the source",
      "flag": "verify-differ"
     }
    ],
-   "gap": 3,
+   "gap": 5,
    "note": "rechtsbuch.sh.ch: index of 432 acts (432 in force); held 424; 0 in force and in scope not held yet, 8 out of scope (land-use plans, concessions, directives, forms: as the builder), 0 published only as PDF; 69 held acts compared with the collection this check (every one within 7 days); 0 candidate acts read",
    "outcome": "no-change",
    "published": {
@@ -52,7 +52,7 @@
    },
    "snapshot": "432 entries, 432 in force (rechtsbuch.sh.ch)",
    "source": "lexwork-schaffhausen",
-   "started": "2026-12-09T16:02:38Z",
+   "started": "2026-12-10T00:31:28Z",
    "unexplained": 0,
    "update": {
     "left_for_next_check": 0,
@@ -82,7 +82,7 @@
     "not_compared_why": null,
     "ok": false,
     "swept": 69,
-    "versions_checked": 95,
+    "versions_checked": 98,
     "versions_differ": 8
    }
   }
