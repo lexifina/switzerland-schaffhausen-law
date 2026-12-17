@@ -6,7 +6,7 @@
 
 How global-law monitors every country: [global-law monitoring/](https://github.com/lexifina/global-law/tree/main/monitoring). This page is the same for Schaffhausen only: every time an official source is read, when, and what came of it (acts added, changed and removed). The machine-readable form is [data/checks/](../data/checks/) (JSON Lines, schema `lexifina-check/1`), in `git log` as `Kind: check` commits, and month by month in [checks/](checks/).
 
-**Last check:** 2026-12-16 15:06 UTC, Schaffhausen: systematic collection (rechtsbuch.sh.ch): 0 addresses read; 0 added, 0 changed, 0 removed; the check failed; 0 not published, 0 of them with no reason.
+**Last check:** 2026-12-17 15:07 UTC, Schaffhausen: systematic collection (rechtsbuch.sh.ch): 0 addresses read; 0 added, 0 changed, 0 removed; the check failed; 0 not published, 0 of them with no reason.
 
 ## Sources
 
@@ -18,6 +18,14 @@ How global-law monitors every country: [global-law monitoring/](https://github.c
 
 | Started (UTC) | Source | Read | Added | Changed | Removed | Not published (no reason) | Result | Commits |
 | --- | --- | ---: | ---: | ---: | ---: | ---: | --- | ---: |
+| [2026-12-17 15:07](checks/2026-12.md#ch-lexwork-schaffhausen-20261217t150702z) | lexwork-schaffhausen | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
+| [2026-12-17 14:07](checks/2026-12.md#ch-lexwork-schaffhausen-20261217t140739z) | lexwork-schaffhausen | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
+| [2026-12-17 13:07](checks/2026-12.md#ch-lexwork-schaffhausen-20261217t130703z) | lexwork-schaffhausen | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
+| [2026-12-17 12:06](checks/2026-12.md#ch-lexwork-schaffhausen-20261217t120651z) | lexwork-schaffhausen | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
+| [2026-12-17 11:07](checks/2026-12.md#ch-lexwork-schaffhausen-20261217t110704z) | lexwork-schaffhausen | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
+| [2026-12-17 10:08](checks/2026-12.md#ch-lexwork-schaffhausen-20261217t100829z) | lexwork-schaffhausen | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
+| [2026-12-17 09:21](checks/2026-12.md#ch-lexwork-schaffhausen-20261217t092128z) | lexwork-schaffhausen | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
+| [2026-12-17 05:29](checks/2026-12.md#ch-lexwork-schaffhausen-20261217t052921z) | lexwork-schaffhausen | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
 | [2026-12-16 15:06](checks/2026-12.md#ch-lexwork-schaffhausen-20261216t150650z) | lexwork-schaffhausen | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
 | [2026-12-16 14:06](checks/2026-12.md#ch-lexwork-schaffhausen-20261216t140659z) | lexwork-schaffhausen | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
 | [2026-12-16 13:06](checks/2026-12.md#ch-lexwork-schaffhausen-20261216t130651z) | lexwork-schaffhausen | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
