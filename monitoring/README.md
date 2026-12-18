@@ -6,7 +6,7 @@
 
 Wie global-law jedes Land beobachtet: [global-law monitoring/](https://github.com/lexifina/global-law/tree/main/monitoring). Diese Seite zeigt dasselbe nur für Schaffhausen: jedes Lesen einer amtlichen Quelle, wann, und was daraus folgte (Vorschriften hinzugefügt, geändert und entfernt). Maschinenlesbar in [data/checks/](../data/checks/) (JSON Lines, Schema `lexifina-check/1`), in `git log` als Commits mit `Kind: check` und Monat für Monat in [checks/](checks/).
 
-**Letzte Prüfung:** 2026-12-17 15:07 UTC, Schaffhausen: Systematische Sammlung (rechtsbuch.sh.ch): 0 Adressen gelesen; 0 hinzugefügt, 0 geändert, 0 entfernt; die Prüfung ist fehlgeschlagen; 0 nicht veröffentlicht, davon 0 ohne Grund.
+**Letzte Prüfung:** 2026-12-18 23:39 UTC, Schaffhausen: Systematische Sammlung (rechtsbuch.sh.ch): 0 Adressen gelesen; 0 hinzugefügt, 0 geändert, 0 entfernt; die Prüfung ist fehlgeschlagen; 0 nicht veröffentlicht, davon 0 ohne Grund.
 
 ## Quellen
 
@@ -18,6 +18,11 @@ Wie global-law jedes Land beobachtet: [global-law monitoring/](https://github.co
 
 | Beginn (UTC) | Quelle | Gelesen | Hinzugefügt | Geändert | Entfernt | Nicht veröffentlicht (ohne Grund) | Ergebnis | Commits |
 | --- | --- | ---: | ---: | ---: | ---: | ---: | --- | ---: |
+| [2026-12-18 23:39](checks/2026-12.md#ch-lexwork-schaffhausen-20261218t233933z) | lexwork-schaffhausen | 0 | 0 | 0 | 0 | 0 (0) | die Prüfung ist fehlgeschlagen | — |
+| [2026-12-18 11:07](checks/2026-12.md#ch-lexwork-schaffhausen-20261218t110717z) | lexwork-schaffhausen | 0 | 0 | 0 | 0 | 0 (0) | die Prüfung ist fehlgeschlagen | — |
+| [2026-12-18 09:06](checks/2026-12.md#ch-lexwork-schaffhausen-20261218t090650z) | lexwork-schaffhausen | 0 | 0 | 0 | 0 | 0 (0) | die Prüfung ist fehlgeschlagen | — |
+| [2026-12-18 08:06](checks/2026-12.md#ch-lexwork-schaffhausen-20261218t080650z) | lexwork-schaffhausen | 0 | 0 | 0 | 0 | 0 (0) | die Prüfung ist fehlgeschlagen | — |
+| [2026-12-18 05:48](checks/2026-12.md#ch-lexwork-schaffhausen-20261218t054816z) | lexwork-schaffhausen | 0 | 0 | 0 | 0 | 0 (0) | die Prüfung ist fehlgeschlagen | — |
 | [2026-12-17 15:07](checks/2026-12.md#ch-lexwork-schaffhausen-20261217t150702z) | lexwork-schaffhausen | 0 | 0 | 0 | 0 | 0 (0) | die Prüfung ist fehlgeschlagen | — |
 | [2026-12-17 14:07](checks/2026-12.md#ch-lexwork-schaffhausen-20261217t140739z) | lexwork-schaffhausen | 0 | 0 | 0 | 0 | 0 (0) | die Prüfung ist fehlgeschlagen | — |
 | [2026-12-17 13:07](checks/2026-12.md#ch-lexwork-schaffhausen-20261217t130703z) | lexwork-schaffhausen | 0 | 0 | 0 | 0 | 0 (0) | die Prüfung ist fehlgeschlagen | — |
