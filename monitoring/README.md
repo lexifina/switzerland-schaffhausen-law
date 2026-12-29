@@ -6,7 +6,7 @@
 
 Wie global-law jedes Land beobachtet: [global-law monitoring/](https://github.com/lexifina/global-law/tree/main/monitoring). Diese Seite zeigt dasselbe nur für Schaffhausen: jedes Lesen einer amtlichen Quelle, wann, und was daraus folgte (Vorschriften hinzugefügt, geändert und entfernt). Maschinenlesbar in [data/checks/](../data/checks/) (JSON Lines, Schema `lexifina-check/1`), in `git log` als Commits mit `Kind: check` und Monat für Monat in [checks/](checks/).
 
-**Letzte Prüfung:** 2026-12-26 21:25 UTC, Schaffhausen: Systematische Sammlung (rechtsbuch.sh.ch): 0 Adressen gelesen; 0 hinzugefügt, 0 geändert, 0 entfernt; die Prüfung ist fehlgeschlagen; 0 nicht veröffentlicht, davon 0 ohne Grund.
+**Letzte Prüfung:** 2026-12-29 15:07 UTC, Schaffhausen: Systematische Sammlung (rechtsbuch.sh.ch): 0 Adressen gelesen; 0 hinzugefügt, 0 geändert, 0 entfernt; die Prüfung ist fehlgeschlagen; 0 nicht veröffentlicht, davon 0 ohne Grund.
 
 ## Quellen
 
@@ -18,6 +18,14 @@ Wie global-law jedes Land beobachtet: [global-law monitoring/](https://github.co
 
 | Beginn (UTC) | Quelle | Gelesen | Hinzugefügt | Geändert | Entfernt | Nicht veröffentlicht (ohne Grund) | Ergebnis | Commits |
 | --- | --- | ---: | ---: | ---: | ---: | ---: | --- | ---: |
+| [2026-12-29 15:07](checks/2026-12.md#ch-lexwork-schaffhausen-20261229t150700z) | lexwork-schaffhausen | 0 | 0 | 0 | 0 | 0 (0) | die Prüfung ist fehlgeschlagen | — |
+| [2026-12-29 14:07](checks/2026-12.md#ch-lexwork-schaffhausen-20261229t140713z) | lexwork-schaffhausen | 0 | 0 | 0 | 0 | 0 (0) | die Prüfung ist fehlgeschlagen | — |
+| [2026-12-29 13:07](checks/2026-12.md#ch-lexwork-schaffhausen-20261229t130711z) | lexwork-schaffhausen | 0 | 0 | 0 | 0 | 0 (0) | die Prüfung ist fehlgeschlagen | — |
+| [2026-12-29 12:08](checks/2026-12.md#ch-lexwork-schaffhausen-20261229t120815z) | lexwork-schaffhausen | 0 | 0 | 0 | 0 | 0 (0) | die Prüfung ist fehlgeschlagen | — |
+| [2026-12-29 11:07](checks/2026-12.md#ch-lexwork-schaffhausen-20261229t110713z) | lexwork-schaffhausen | 0 | 0 | 0 | 0 | 0 (0) | die Prüfung ist fehlgeschlagen | — |
+| [2026-12-29 10:07](checks/2026-12.md#ch-lexwork-schaffhausen-20261229t100707z) | lexwork-schaffhausen | 0 | 0 | 0 | 0 | 0 (0) | die Prüfung ist fehlgeschlagen | — |
+| [2026-12-29 08:08](checks/2026-12.md#ch-lexwork-schaffhausen-20261229t080841z) | lexwork-schaffhausen | 0 | 0 | 0 | 0 | 0 (0) | die Prüfung ist fehlgeschlagen | — |
+| [2026-12-29 05:20](checks/2026-12.md#ch-lexwork-schaffhausen-20261229t052047z) | lexwork-schaffhausen | 0 | 0 | 0 | 0 | 0 (0) | die Prüfung ist fehlgeschlagen | — |
 | [2026-12-26 21:25](checks/2026-12.md#ch-lexwork-schaffhausen-20261226t212502z) | lexwork-schaffhausen | 0 | 0 | 0 | 0 | 0 (0) | die Prüfung ist fehlgeschlagen | — |
 | [2026-12-23 08:09](checks/2026-12.md#ch-lexwork-schaffhausen-20261223t080944z) | lexwork-schaffhausen | 0 | 0 | 0 | 0 | 0 (0) | die Prüfung ist fehlgeschlagen | — |
 | [2026-12-23 05:20](checks/2026-12.md#ch-lexwork-schaffhausen-20261223t052019z) | lexwork-schaffhausen | 0 | 0 | 0 | 0 | 0 (0) | die Prüfung ist fehlgeschlagen | — |
@@ -122,9 +130,6 @@ Wie global-law jedes Land beobachtet: [global-law monitoring/](https://github.co
 | [2026-12-02 06:12](checks/2026-12.md#ch-lexwork-schaffhausen-20261202t061259z) | lexwork-schaffhausen | 121 | 0 | 1 | 0 | 3 (0) | Änderungen gefunden `verify-differ` | [3](https://github.com/lexifina/switzerland-schaffhausen-law/compare/176dfc25da14...18699038d205) |
 | [2026-12-01 06:38](checks/2026-12.md#ch-lexwork-schaffhausen-20261201t063830z) | lexwork-schaffhausen | 140 | 0 | 0 | 0 | 2 (0) | keine Änderung `verify-differ` | — |
 | [2026-11-30 06:34](checks/2026-11.md#ch-lexwork-schaffhausen-20261130t063420z) | lexwork-schaffhausen | 130 | 0 | 0 | 0 | 4 (0) | keine Änderung `verify-differ` | — |
-| [2026-11-29 06:23](checks/2026-11.md#ch-lexwork-schaffhausen-20261129t062301z) | lexwork-schaffhausen | 139 | 0 | 0 | 0 | 6 (0) | keine Änderung `verify-differ` | — |
-| [2026-11-28 06:29](checks/2026-11.md#ch-lexwork-schaffhausen-20261128t062956z) | lexwork-schaffhausen | 133 | 0 | 0 | 0 | 2 (0) | keine Änderung `verify-differ` | — |
-| [2026-11-27 06:39](checks/2026-11.md#ch-lexwork-schaffhausen-20261127t063905z) | lexwork-schaffhausen | 129 | 0 | 0 | 0 | 1 (0) | keine Änderung `verify-differ` | — |
 
 ## Selbst prüfen
 

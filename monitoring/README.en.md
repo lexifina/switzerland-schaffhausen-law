@@ -6,7 +6,7 @@
 
 How global-law monitors every country: [global-law monitoring/](https://github.com/lexifina/global-law/tree/main/monitoring). This page is the same for Schaffhausen only: every time an official source is read, when, and what came of it (acts added, changed and removed). The machine-readable form is [data/checks/](../data/checks/) (JSON Lines, schema `lexifina-check/1`), in `git log` as `Kind: check` commits, and month by month in [checks/](checks/).
 
-**Last check:** 2026-12-26 21:25 UTC, Schaffhausen: systematic collection (rechtsbuch.sh.ch): 0 addresses read; 0 added, 0 changed, 0 removed; the check failed; 0 not published, 0 of them with no reason.
+**Last check:** 2026-12-29 15:07 UTC, Schaffhausen: systematic collection (rechtsbuch.sh.ch): 0 addresses read; 0 added, 0 changed, 0 removed; the check failed; 0 not published, 0 of them with no reason.
 
 ## Sources
 
@@ -18,6 +18,14 @@ How global-law monitors every country: [global-law monitoring/](https://github.c
 
 | Started (UTC) | Source | Read | Added | Changed | Removed | Not published (no reason) | Result | Commits |
 | --- | --- | ---: | ---: | ---: | ---: | ---: | --- | ---: |
+| [2026-12-29 15:07](checks/2026-12.md#ch-lexwork-schaffhausen-20261229t150700z) | lexwork-schaffhausen | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
+| [2026-12-29 14:07](checks/2026-12.md#ch-lexwork-schaffhausen-20261229t140713z) | lexwork-schaffhausen | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
+| [2026-12-29 13:07](checks/2026-12.md#ch-lexwork-schaffhausen-20261229t130711z) | lexwork-schaffhausen | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
+| [2026-12-29 12:08](checks/2026-12.md#ch-lexwork-schaffhausen-20261229t120815z) | lexwork-schaffhausen | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
+| [2026-12-29 11:07](checks/2026-12.md#ch-lexwork-schaffhausen-20261229t110713z) | lexwork-schaffhausen | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
+| [2026-12-29 10:07](checks/2026-12.md#ch-lexwork-schaffhausen-20261229t100707z) | lexwork-schaffhausen | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
+| [2026-12-29 08:08](checks/2026-12.md#ch-lexwork-schaffhausen-20261229t080841z) | lexwork-schaffhausen | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
+| [2026-12-29 05:20](checks/2026-12.md#ch-lexwork-schaffhausen-20261229t052047z) | lexwork-schaffhausen | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
 | [2026-12-26 21:25](checks/2026-12.md#ch-lexwork-schaffhausen-20261226t212502z) | lexwork-schaffhausen | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
 | [2026-12-23 08:09](checks/2026-12.md#ch-lexwork-schaffhausen-20261223t080944z) | lexwork-schaffhausen | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
 | [2026-12-23 05:20](checks/2026-12.md#ch-lexwork-schaffhausen-20261223t052019z) | lexwork-schaffhausen | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
@@ -122,9 +130,6 @@ How global-law monitors every country: [global-law monitoring/](https://github.c
 | [2026-12-02 06:12](checks/2026-12.md#ch-lexwork-schaffhausen-20261202t061259z) | lexwork-schaffhausen | 121 | 0 | 1 | 0 | 3 (0) | changes found `verify-differ` | [3](https://github.com/lexifina/switzerland-schaffhausen-law/compare/176dfc25da14...18699038d205) |
 | [2026-12-01 06:38](checks/2026-12.md#ch-lexwork-schaffhausen-20261201t063830z) | lexwork-schaffhausen | 140 | 0 | 0 | 0 | 2 (0) | no change `verify-differ` | — |
 | [2026-11-30 06:34](checks/2026-11.md#ch-lexwork-schaffhausen-20261130t063420z) | lexwork-schaffhausen | 130 | 0 | 0 | 0 | 4 (0) | no change `verify-differ` | — |
-| [2026-11-29 06:23](checks/2026-11.md#ch-lexwork-schaffhausen-20261129t062301z) | lexwork-schaffhausen | 139 | 0 | 0 | 0 | 6 (0) | no change `verify-differ` | — |
-| [2026-11-28 06:29](checks/2026-11.md#ch-lexwork-schaffhausen-20261128t062956z) | lexwork-schaffhausen | 133 | 0 | 0 | 0 | 2 (0) | no change `verify-differ` | — |
-| [2026-11-27 06:39](checks/2026-11.md#ch-lexwork-schaffhausen-20261127t063905z) | lexwork-schaffhausen | 129 | 0 | 0 | 0 | 1 (0) | no change `verify-differ` | — |
 
 ## Check it yourself
 
